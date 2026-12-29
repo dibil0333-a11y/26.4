@@ -1,0 +1,10 @@
+{
+  "item.snowmanmod.edible_snowball": "Съедобный снежок",
+  "snowmanmod.dialog.title": "Кем ты будешь?",
+  "snowmanmod.dialog.body": "Снеговику нужен холод: следи за шкалой внизу экрана.",
+  "snowmanmod.dialog.snowman": "Снеговик",
+  "snowmanmod.dialog.player": "Обычный игрок",
+  "snowmanmod.chosen.snowman": "Теперь ты снеговик!",
+  "snowmanmod.chosen.player": "Теперь ты обычный игрок.",
+  "snowmanmod.hint": "Выбрать, кем играть, можно командой /snowman"
+}

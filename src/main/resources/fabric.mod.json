@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "snowmanmod",
+  "version": "${version}",
+  "name": "Snowman Mod",
+  "description": "Play as a normal player or as a snowman with a cold bar.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.snowmanmod.SnowmanMod"
+    ],
+    "client": [
+      "com.snowmanmod.client.SnowmanModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "item.snowmanmod.edible_snowball": "Edible Snowball",
+  "snowmanmod.dialog.title": "Who will you be?",
+  "snowmanmod.dialog.body": "A snowman needs cold: watch the bar at the bottom of the screen.",
+  "snowmanmod.dialog.snowman": "Snowman",
+  "snowmanmod.dialog.player": "Normal player",
+  "snowmanmod.chosen.snowman": "You are now a snowman!",
+  "snowmanmod.chosen.player": "You are now a normal player.",
+  "snowmanmod.hint": "Use /snowman to choose who to play as"
+}

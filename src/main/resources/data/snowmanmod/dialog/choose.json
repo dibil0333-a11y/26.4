@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "translate": "snowmanmod.dialog.title"
+  },
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "translate": "snowmanmod.dialog.body"
+    }
+  },
+  "actions": [
+    {
+      "label": {
+        "translate": "snowmanmod.dialog.snowman"
+      },
+      "action": {
+        "type": "run_command",
+        "command": "snowman choose snowman"
+      }
+    },
+    {
+      "label": {
+        "translate": "snowmanmod.dialog.player"
+      },
+      "action": {
+        "type": "run_command",
+        "command": "snowman choose player"
+      }
+    }
+  ],
+  "columns": 2,
+  "pause": false,
+  "can_close_with_escape": true,
+  "after_action": "close"
+}
